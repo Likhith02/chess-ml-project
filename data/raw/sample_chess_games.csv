@@ -1,0 +1,32 @@
+rated,white_rating,black_rating,opening_eco,opening_name,opening_ply,increment_code,winner,victory_status
+true,1650,1580,C50,Italian Game,4,10+0,white,mate
+true,1420,1500,B01,Scandinavian Defense,3,10+5,black,resign
+false,1800,1790,D02,Queen's Pawn Game,2,5+3,draw,draw
+true,1200,1350,C20,King's Pawn Game,2,15+10,black,mate
+true,2100,1980,B90,Sicilian Defense Najdorf,6,3+0,white,resign
+true,1750,1770,C65,Ruy Lopez Berlin Defense,5,3+2,black,resign
+false,1550,1550,A40,Queen's Pawn Opening,2,10+0,draw,draw
+true,1320,1260,C44,Scotch Game,4,5+0,white,mate
+true,1480,1600,E60,King's Indian Defense,5,10+0,black,mate
+true,1680,1660,D30,Queen's Gambit Declined,4,30+0,white,resign
+false,1900,1920,B12,Caro-Kann Defense,3,3+2,black,mate
+true,1520,1510,C42,Petrov Defense,3,10+5,draw,draw
+true,1380,1300,C00,French Defense,2,5+5,white,mate
+true,1600,1710,A45,Trompowsky Attack,2,5+3,black,resign
+false,2000,1980,D15,Queen's Gambit Slav,4,15+10,draw,draw
+true,1100,1040,B00,Owen Defense,2,10+0,white,mate
+true,1450,1490,C45,Scotch Game,4,3+0,black,mate
+true,1720,1680,C78,Ruy Lopez,6,10+0,white,resign
+false,1580,1580,A57,Benko Gambit,4,5+3,draw,draw
+true,1820,1750,B22,Sicilian Alapin,3,10+5,white,mate
+true,1360,1420,D06,Queen's Gambit,3,15+10,black,resign
+true,1490,1460,C41,Philidor Defense,3,5+0,white,mate
+false,1700,1700,E12,Queen's Indian Defense,4,10+0,draw,draw
+true,1880,1940,B30,Sicilian Defense,3,3+2,black,mate
+true,1250,1190,C55,Two Knights Defense,4,10+0,white,mate
+true,1660,1690,D37,Queen's Gambit Declined,4,5+5,black,resign
+false,1770,1760,C10,French Defense Rubinstein,3,30+0,draw,draw
+true,1540,1470,B07,Pirc Defense,3,3+2,white,resign
+true,1400,1510,A00,Polish Opening,2,10+5,black,mate
+true,1620,1600,C66,Ruy Lopez Berlin Defense,5,15+10,white,mate
+true,1500,1490,D20,Queen's Gambit Accepted,3,5+3,draw,draw
